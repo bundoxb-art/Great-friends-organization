@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NGO Foundation</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    :root{
+--green:#123524;
+--gold:#d4af37;
+--cream:#f8f4e8;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Cinzel',serif;
+background:url('https://www.transparenttextures.com/patterns/old-paper.png');
+background-color:var(--cream);
+overflow-x:hidden;
+}
+
+.navbar{
+background:rgba(18,53,36,.95);
+border-bottom:2px solid var(--gold);
+}
+
+.navbar-brand{
+color:var(--gold);
+font-size:1.5rem;
+}
+
+.nav-link{
+color:white;
+margin-left:20px;
+}
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.45),
+rgba(0,0,0,.45)
+),
+url('IMG-20251224-WA0303.jpg');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+position:relative;
+}
+
+.hero-content{
+color:white;
+z-index:2;
+}
+
+.hero h1{
+font-size:5rem;
+text-shadow:0 0 20px rgba(212,175,55,.8);
+}
+
+.donate-btn{
+background:var(--gold);
+padding:15px 35px;
+font-size:1.2rem;
+border:none;
+}
+
+.floating{
+position:absolute;
+border:2px solid gold;
+animation:float 10s infinite ease-in-out;
+}
+
+.floating-1{
+width:120px;
+height:120px;
+top:20%;
+left:10%;
+transform:rotate(30deg);
+}
+
+.floating-2{
+width:180px;
+height:180px;
+right:10%;
+bottom:20%;
+transform:rotate(-20deg);
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-40px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+.mission,
+.impact{
+padding:120px 0;
+}
+
+.impact-card{
+
+background:white;
+border:3px solid var(--gold);
+
+padding:40px;
+
+text-align:center;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.15);
+
+transition:.4s;
+}
+
+.impact-card:hover{
+
+transform:
+perspective(800px)
+rotateX(10deg)
+rotateY(10deg);
+
+}
+
+footer{
+
+background:var(--green);
+
+color:white;
+
+padding:30px;
+
+text-align:center;
+
+border-top:2px solid gold;
+
+}
+.image-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+.image-grid img{
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.mpesa-container{
+    background-color: #28a745;
+    padding: 20px;
+    text-align: center;
+    width: 50%;
+    border-radius: 10px;
+}
+.mpesa-logo{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+.mpesa-logo img{
+    width: 80px;
+    height: 40px;
+    display: inline-block;
+}
+.paybill-info{
+    margin-top: 20px;
+    color: white;
+    font-size: 18px;
+}
+.paybill-number span{
+    display: inline-block;
+    background-color: white;
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border-radius: 5px;
+}
+.account-number{
+    background-color: white;
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+    letter-spacing: 2px;
+}
+.bank-card{
+    background-color: #006400;
+    color: white;
+    width: 46%;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.logo1{
+    font-size: 36px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    color: #006400;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+.logo1 .C{
+    border: 3px solid #006400;
+    border-right: none;
+    padding: 2px 0 2px 5px;
+}
+.logo1 .O{
+    border: 3px solid #006400;
+    padding: 2px 5px 2px 0;
+}
+.bank-name{
+    font-size: 24px;
+    font-weight: bold;
+}
+.slogan{
+    font-size: 14px;
+    font-style: italic;
+    margin-top: -3px;
+}
+.details{
+    font-size: 18px;
+}
+.labelss{
+    font-weight: bold;
+    margin-top: 15px;
+    color: #f0f0f0;
+}
+.value{
+    background-color: green;
+    color: black;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-top: 5px;
+    width: 50%;
+}
+.name-value{
+    font-weight: bold;
+}
+.account-number span{
+    display: inline-block;
+    width: 30px;
+    height: 40px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 3px;
+}
+.labelss{
+    color: black;
+}
+.value name-value{
+    width: 50%;
+}
+.logo
+{
+    height: 45px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 12px;
+
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            <img src="IMG-20241109-WA0039 (1).jpg" alt="GFO logo" class="logo"> GREAT FRIENDS ORGANIZATION
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#mission">Mission</a>
+                </li>
+                <li>
+                    <a class="nav-link" href="#Aboutus">Aboutus</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#impact">Impact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#donate">Donate</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="floating floating-1"></div>
+    <div class="floating floating-2"></div>
+
+    <div class="container text-center hero-content">
+
+        <h1>Serving humanity is our pride</h1>
+
+        <p>
+            Transforming lives through compassion,
+            empowerment and sustainable development.
+        </p>
+
+        <a href="#Get involved" button class="btn donate-btn">
+            Donate Now
+        </a>
+
+    </div>
+
+</section>
+
+<section id="Our cause" class="Our cause">
+
+<div class="container">
+
+<h2>Our Cause</h2>
+
+<P>
+        At Great Friends Organization, we are driven by passion to create lasting impact in the lives of those around us. Our cause is centered around empowering communities, fostering growth, and promoting inclusivity and diversity. We believe that every individual deserves a chance to thrive, and we are dedicated to making that a reality.
+    </P>
+    <p>
+        We live in a world where inequality, poverty, and injustice are still prevalent. Many individuals and communities are marginalized, excluded, and denied access to basic rights and opportunities. At Great Friends Organization, we are committed to addressing these issues head on. We believe that every person has the potential to make a difference, and we are dedicated to unlocking that potential.
+    </p>
+    <p>We focus on several key areas including:</p>
+        <ol type="i">
+            <li>Providing food and basic necessities to underprivileged families.</li>
+            <li>Supporting education through scholarships and school supplies.</li>
+            <li>Organizing community clean-ups and environmental conservation drives.</li>
+            <li>Promoting health and wellness</li>
+            <li>Advocating for social justice </li>
+        </ol>
+      <p>Our goal is to create a world where every individual has the opportunity to thrive . A world where everyone has access to quality education, healthcare, and economic opportunities. A world where social justice and equality are a reality for all.</p>
+      <p>We believe that our work is not just about providing aid, but about creating sustainable solutions that address the root causes of poverty and inequality. We work closely with local communities, partners and stakeholders to design and implement programs that meet the unique needs of each community.</p>
+      <p>We invite you to join us on this journey. Together, we can can create brighter future for all. A future where every individual has the chance to reach their full potential, where communities are empowered, and where social justice and equality are a reality</p>
+      
+      <h3>WHY OUR CAUSE MATTERS:</h3>
+      <p>Our cause matters because it is about people. People who deserve a chance to thrive, to grow, and to suceed. It is about communities that deserve to be empowered, to be heard and to be respected. It is about creating a world that is more just, more equal, and more compassionate.</p>
+      <p>We believe that every individual has the power to make a difference, and we are dedicated to unlocking that potential in everyone we touch. Join us, and together, let's create a brighter future for all.</p>
+</div>
+
+</section>
+<section id="About us" class="About us">
+
+<div class="container">
+
+<h2>About us</h2>
+
+<p>
+Great Friends Organization, we believe that every individual deserves a chance to thrive.Our mission is to empower communities, foster growth, and create lasting impact.We are a passionate team of individuals dedicated to making a difference in the lives of those around us.</p>
+       <p> Our journey began with a simple yet powerful idea: to bring people together and create opportunities for growth and development. Today, we are proud to be a leading voice for change in our community, working tirellessly to address pressing issues and create a brighter future for all.</p>
+       <p>Our team is comprised of individuals from diverse backgrounds and experiences, united by a shared passion for service and commitment to excellence. we work closely with local partners, stakeholders, and community members to design and implement programs that meet the unique needs of our community.</p>
+</p>
+
+</div>
+
+</section>
+<section id="Events" class="Events">
+
+<div class="container">
+
+<h2>Events</h2>
+
+<p>
+<p>We are proud to host a range of events and programs that bring our community together and creatte opportunities for growth and development.From workshops and seminars to fundraising galas and community outreach initiatives, we are always looking for ways to engage and inspire</p>
+   <p>some of our upcoming events include:</p>
+   <ol type="i">
+    <li>Empowerment Workshop: A hands-on workshop focused on building skills and confidence for young women</li>
+    <li>Community Clean-Up: A day of service dedicated to beautifying our local parks and neighborhoods</li>
+    <li>Fundraising Gala: An evening of music, food, and inspiration as we celebrate our community's achievements</li>
+   </ol>
+   <p>We invite you to join us and be a part of the movement.Together, we can create a brighter future for all.By the grace of God 2025 was awesome, I bet you 2026 is gonna be lit.Keep tuned for our events this year.</p>
+    <h3>Here are some snaps from our visits at Miale Childrens Home</h3>
+    <div class="image-grid">
+    <img src="IMG-20250329-WA0058.jpg">
+    <img src="IMG-20250329-WA0060 (1).jpg">
+    <img src="IMG-20250329-WA0057.jpg">
+    <img src="IMG-20250329-WA0053.jpg">
+    <img src="IMG-20241215-WA0015.jpg">
+    <img src="IMG-20241215-WA0014.jpg">
+    <img src="IMG-20241215-WA0019.jpg">
+    <img src="IMG_20241214_141239.jpg">
+    <img src="IMG_20241214_141816.jpg">
+    <img src="IMG_20241214_143802.jpg">
+    <img src="IMG-20251224-WA0058.jpg">
+    <img src="IMG-20251224-WA0083.jpg">
+    <img src="IMG-20251224-WA0091.jpg">
+    <img src="IMG-20251224-WA0100.jpg">
+    <img src="IMG-20251224-WA0110.jpg">
+    <img src="IMG-20251224-WA0132.jpg">
+    <img src="IMG-20251224-WA0167.jpg">
+    <img src="IMG-20251224-WA0171.jpg">
+    <img src="IMG-20251224-WA0185.jpg">
+    <img src="IMG-20251224-WA0202.jpg">
+    <img src="IMG-20251224-WA0226.jpg">
+    <img src="IMG-20251224-WA0232~2.jpg">
+     <img src="IMG-20251224-WA0284.jpg">
+     <img src="IMG-20251224-WA0298.jpg">
+     <img src="IMG-20251224-WA0185.jpg">
+     <img src="Screenshot_20260124-083906.jpg">
+     <img src="IMG-20251224-WA0252.jpg">
+     <img src="IMG-20251224-WA0281.jpg">
+     <img src="IMG_20241214_121433.jpg">
+     <img src="IMG_20241214_120224.jpg">
+     <img src="IMG_20241214_121628.jpg">
+     <img src="IMG-20250329-WA0007 (1).jpg">
+     <img src="IMG-20241210-WA0011.jpg">
+     <img src="IMG-20251224-WA0005.jpg">
+     <img src="IMG-20251224-WA0016.jpg">
+     <img src="IMG-20251224-WA0018.jpg">
+     <img src="IMG-20251224-WA0020.jpg">
+     <img src="IMG-20251224-WA0030.jpg">
+     <img src="IMG-20251224-WA0031.jpg">
+     <img src="IMG-20251224-WA0035.jpg">
+     <img src="IMG-20251224-WA0036.jpg">
+     <img src="IMG-20251224-WA0040.jpg">
+     <img src="IMG-20251224-WA0042.jpg">
+     <img src="IMG-20251224-WA0044.jpg">
+     <img src="IMG-20251224-WA0049.jpg">
+     <img src="IMG-20251224-WA0052.jpg">
+     <img src="IMG-20251224-WA0056.jpg">
+     <img src="IMG-20251224-WA0060.jpg">
+     <img src="IMG-20251224-WA0064.jpg">
+     <img src="IMG-20251224-WA0068.jpg">
+     <img src="IMG-20251224-WA0073.jpg">
+     <img src="IMG-20251224-WA0079.jpg">
+     <img src="IMG-20251224-WA0054.jpg">
+     <img src="IMG-20251224-WA0261.jpg">
+     </div>
+</p>
+
+</div>
+
+</section>
+<section id="Get involved" class="Get involved">
+
+<div class="container">
+
+<h2>Get involved</h2>
+
+ <p>There are many ways to get involved with Great Friends Organization. Whether you are looking to volunteer, donate, or simply learn more, we invite you to join our community and be a part of the movement.</p>
+   <ul>
+    <li>Volunteer: Share your time and talents to make a difference</li>
+    <li>Donate: Support our programs and initiatives with financial contribution</li>
+    <li>Partner: Collaborate with us to create lasting impact in our community</li>
+   </ul>
+    <h3>WONDERING WHY YOU SHOULD BE PART OF US?</h3>
+    <ol type="1">
+        <li>We are trusted by communities for impactful charity programs.</li>
+        <li>We are dedicated volunteers committed to making a difference.</li>
+        <li>We are fully transparent and accountable with all rersources.</li>
+    </ol>
+    <h3>YOU CAN MAKE A DIFFERENCE,HERE ARE THE WAYS IN WHICH YOU CAN HELP IN TERMS OF DONATION:</h3>
+    <p>You can supoport us through donating:</p>
+    <ol type="I">
+<li>Foodstuffs</li>
+<li>Shoes</li>
+<li>Sanitary Towels</li>
+<li>Diapers</li>
+<li>School Supplies</li>
+    </ol>
+    <p>FOR FINANCIAL CONTRIBUTION, KINDLY USE THE PAYMENT METHODS BELOW:</p>
+<section>
+    <div class="mpesa-container">
+        <div class="mpesa logo">
+           <h2 style="font-family: Arial, Helvetica, sans-serif;color: white;font-weight: bold;">LIPA NA MPESA</h2> <img src="1UCUl2bSj2RCyq6H.jpg" style="height:50px; width:50px;" alt="M-pesa Logo">
+        </div>
+        <div class="paybill-info">
+            <p>ENTER BUSINESS NUMBER</p>
+            <div class="paybill-number">
+                <span>4</span>
+                <span>0</span>
+                <span>0</span>
+                <span>2</span>
+                <span>2</span>
+                <span>2</span>
+            </div>
+            <p>ACCOUNT NUMBER</p>
+            <div class="account-number">
+                90776#NAME
+            </div>
+    </div>
+</div>
+</section>
+<br><br>
+<section>
+<div class="bank-card">
+    <div class="logo1">
+        <span class="C">C</span>
+        <span class="O">O</span>
+        BANK
+    </div>
+    <div class="bank-name">
+        CO-OPERATIVE BANK
+    </div>
+    <div class="slogan">We are you</div>
+</div>
+<div class="details">
+    <div class="labelsss">NAME</div>
+</div>
+<div class="value name-value">GREAT FRIENDS CBO</div>
+<div class="labelss">ACCOUNT NUMBER</div>
+<div class="value account-number">
+    <span>0</span>
+    <span>1</span>
+    <span>1</span>
+    <span>0</span>
+    <span>0</span>
+    <span>9</span>
+    <span>6</span>
+    <span>9</span>
+    <span>8</span>
+    <span>2</span>
+    <span>6</span>
+    <span>0</span>
+    <span>0</span>
+    <span>1</span>
+</div>
+</section>
+<br><br>
+<section>
+<div class="form-container">
+    <p>You can also join us and make a difference.
+       For registration kindly fill the sign-up form below:
+    </p>
+    <h3>JOIN OUR COMMUNITY</h3>
+    <form id="signup-form">
+        <div class="form-group">
+            <input type="text" id="name" placeholder="Full Name">
+            <label for="name">Full Name</label>
+        </div>
+        <div class="form-group">
+            <input type="email" id="email" placeholder="Email Address">
+            <label for="email">Email Address</label>
+        </div>
+        <div class="form-group">
+            <input type="password" id="password" placeholder="password">
+            <label for="password">Password</label>
+        </div>
+        <div class="form-group">
+            <input type="password" id="password" placeholder="Confirm Password">
+            <label for="confirm-password">Confirm Password</label>
+        </div>
+        <button type="submit">Sign Up</button>
+    </form>
+</div>
+<script src="signup.js"></script>
+</section>
+
+</div>
+
+</section>
+<section id="impact" class="impact">
+
+<div class="container">
+
+<h2>Our Impact</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="impact-card">
+<h3>50K+</h3>
+<p>Lives Improved</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="impact-card">
+<h3>120+</h3>
+<p>Projects Completed</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="impact-card">
+<h3>30+</h3>
+<p>Countries Reached</p>
+</div>
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 GREAT FRIENDS ORGANIZATION. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
