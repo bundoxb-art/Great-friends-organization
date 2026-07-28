@@ -1,7 +1,7 @@
 {
   "name": "modern-ngo-website",
   "version": "1.0.0",
-  "main": "messageform.js",
+  "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
@@ -11,6 +11,8 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "body-parser": "^2.3.0",
+    "cors": "^2.8.6",
     "express": "^5.2.1"
   }
 }
